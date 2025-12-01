@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: poppins, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #222;
+}
+
+.card {
+    width: 90%;
+    max-width: 470px;
+    background: #0A0908;
+    color: white;
+    margin: 100px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+   
+}
+
+.search {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+
+}
+
+.search input {
+    border: 0;
+    outline: 0;
+    width: 70%;
+    background: #F2F4F3;
+    color: #555555;
+    padding: 10px 25px;
+    height: 48px;
+    border-radius: 8px;
+}
+
+.search button {
+    border: 0;
+    outline: 0;
+    background: #0600c0;
+    color: white;
+    padding: 10px 25px;
+    height: 48px;
+    border-radius: 8px;
+}
+
+.weather {
+    display: flex;
+    flex-direction: column;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
